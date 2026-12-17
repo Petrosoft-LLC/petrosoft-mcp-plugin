@@ -20,13 +20,6 @@
       "oauth": {
         "clientId": "mcp-hub.cstoreoffice.com"
       }
-    },
-    "petrosoft-release-notes": {
-      "type": "http",
-      "url": "https://mcp.petrosoft.cloud/mcp/release-notes",
-      "oauth": {
-        "clientId": "mcp-hub.cstoreoffice.com"
-      }
     }
   }
 }

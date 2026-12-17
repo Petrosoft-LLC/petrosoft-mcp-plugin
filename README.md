@@ -10,8 +10,7 @@ which Petrosoft MCP server fits each task.
     groups, operating hours;
   - `petrosoft-sales-and-margins` — sales, margins, tenders, dayparts,
     cashier performance, refunds and voids;
-  - `petrosoft-feedback` — report a problem, suggest a feature, vote;
-  - `petrosoft-release-notes` — what is new in MCP Hub.
+  - `petrosoft-feedback` — report a problem, suggest a feature, vote.
 - **Skill** `petrosoft-mcp` (`skills/petrosoft-mcp/`):
   - `SKILL.md` — how to pick a server, token budget, safe working rules,
     feedback and release notes;
@@ -19,7 +18,7 @@ which Petrosoft MCP server fits each task.
     choose it;
   - `scenarios.md` — typical business questions.
 
-Only four servers are connected by default: every connected server
+Only three servers are connected by default: every connected server
 adds its tool list to each request. Add specialized servers from the
 catalog when a task needs them — see https://mcp-landing.petrosoft.cloud.
 
