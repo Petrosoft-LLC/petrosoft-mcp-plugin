@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "petrosoft-lite": {
+      "type": "http",
+      "url": "https://mcp.petrosoft.cloud/mcp/lite",
+      "oauth": { "clientId": "mcp-hub.cstoreoffice.com" }
+    },
+    "petrosoft-feedback": {
+      "type": "http",
+      "url": "https://mcp.petrosoft.cloud/mcp/feedback",
+      "oauth": { "clientId": "mcp-hub.cstoreoffice.com" }
+    },
+    "petrosoft-release-notes": {
+      "type": "http",
+      "url": "https://mcp.petrosoft.cloud/mcp/release-notes",
+      "oauth": { "clientId": "mcp-hub.cstoreoffice.com" }
+    }
+  }
+}
