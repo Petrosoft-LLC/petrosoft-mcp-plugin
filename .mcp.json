@@ -1,19 +1,32 @@
 {
   "mcpServers": {
-    "petrosoft-lite": {
+    "petrosoft-account": {
       "type": "http",
-      "url": "https://mcp.petrosoft.cloud/mcp/lite",
-      "oauth": { "clientId": "mcp-hub.cstoreoffice.com" }
+      "url": "https://mcp.petrosoft.cloud/mcp/account",
+      "oauth": {
+        "clientId": "mcp-hub.cstoreoffice.com"
+      }
+    },
+    "petrosoft-sales-and-margins": {
+      "type": "http",
+      "url": "https://mcp.petrosoft.cloud/mcp/sales-and-margins",
+      "oauth": {
+        "clientId": "mcp-hub.cstoreoffice.com"
+      }
     },
     "petrosoft-feedback": {
       "type": "http",
       "url": "https://mcp.petrosoft.cloud/mcp/feedback",
-      "oauth": { "clientId": "mcp-hub.cstoreoffice.com" }
+      "oauth": {
+        "clientId": "mcp-hub.cstoreoffice.com"
+      }
     },
     "petrosoft-release-notes": {
       "type": "http",
       "url": "https://mcp.petrosoft.cloud/mcp/release-notes",
-      "oauth": { "clientId": "mcp-hub.cstoreoffice.com" }
+      "oauth": {
+        "clientId": "mcp-hub.cstoreoffice.com"
+      }
     }
   }
 }

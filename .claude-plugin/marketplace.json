@@ -1,11 +1,13 @@
 {
   "name": "petrosoft",
-  "owner": { "name": "Petrosoft, LLC" },
+  "owner": {
+    "name": "Petrosoft, LLC"
+  },
   "plugins": [
     {
       "name": "petrosoft-mcp",
       "source": "./",
-      "description": "Petrosoft MCP Hub for CStoreOffice: data, feedback and release notes servers plus a guide to every Petrosoft MCP server."
+      "description": "Petrosoft MCP Hub for CStoreOffice: account, sales and margins, feedback and release notes servers plus a guide to every Petrosoft MCP server."
     }
   ]
 }

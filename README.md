@@ -6,8 +6,10 @@ which Petrosoft MCP server fits each task.
 ## What is inside
 
 - **Connectors** (`.mcp.json`), signed in with your Petrosoft account:
-  - `petrosoft-lite` — read-only data: stations, sales, fuel, pricebook,
-    inventory, invoices, shifts, loyalty, lottery, payroll;
+  - `petrosoft-account` — company profile, business units (stations),
+    groups, operating hours;
+  - `petrosoft-sales-and-margins` — sales, margins, tenders, dayparts,
+    cashier performance, refunds and voids;
   - `petrosoft-feedback` — report a problem, suggest a feature, vote;
   - `petrosoft-release-notes` — what is new in MCP Hub.
 - **Skill** `petrosoft-mcp` (`skills/petrosoft-mcp/`):
@@ -17,7 +19,7 @@ which Petrosoft MCP server fits each task.
     choose it;
   - `scenarios.md` — typical business questions.
 
-Only three servers are connected by default: every connected server
+Only four servers are connected by default: every connected server
 adds its tool list to each request. Add specialized servers from the
 catalog when a task needs them — see https://mcp-landing.petrosoft.cloud.
 

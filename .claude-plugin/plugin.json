@@ -1,7 +1,7 @@
 {
   "name": "petrosoft-mcp",
-  "version": "0.1.0",
-  "description": "Petrosoft MCP Hub for CStoreOffice: connects the read-only data server, feedback and release notes, and teaches Claude which Petrosoft MCP server to use for each task.",
+  "version": "0.2.0",
+  "description": "Petrosoft MCP Hub for CStoreOffice: connects the account, sales and margins, feedback and release notes servers, and teaches Claude which Petrosoft MCP server to use for each task.",
   "author": {
     "name": "Petrosoft, LLC",
     "url": "https://mcp-landing.petrosoft.cloud"
