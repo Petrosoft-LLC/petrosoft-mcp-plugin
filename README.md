@@ -36,6 +36,17 @@ claude plugin install petrosoft-mcp@petrosoft
 
 Then sign in with your Petrosoft account when a connector asks for it.
 
+### No rights to install?
+
+In a Team or Enterprise organization, plugins may be managed by an
+administrator. If you see no **Add** button or cannot install the
+plugin, contact the administrator of your Claude organization and ask
+them to:
+
+1. open Organization settings → Plugins;
+2. click **Add** and add this repository as a marketplace;
+3. make `petrosoft-mcp` available to install (or installed by default).
+
 ## License
 
 Proprietary, see [LICENSE](LICENSE). Copyright (c) 2026, Petrosoft LLC.
